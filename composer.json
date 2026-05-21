@@ -3,7 +3,7 @@
   "description": "Type-safe, auto-generated Blade templates for all HTML5 elements with full WCAG, ARIA support and validation.",
   "type": "library",
   "license": "MIT",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "keywords": [
     "html5",
     "blade",
